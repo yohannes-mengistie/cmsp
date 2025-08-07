@@ -1,0 +1,286 @@
+[
+  {
+    "id": "1",
+    "name": "Zemen Capital",
+    "type": "Broker",
+    "licensedDate": "2024-05-15",
+    "description": "Provides equity and bond brokerage services in Ethiopia.",
+    "details": {
+      "overview": "Zemen Capital is a licensed broker...",
+      "status": "Active",
+      "licenseFacts": {
+        "licenseNumber": "BRO-2024-001",
+        "licensedDate": "2024-05-15"
+      },
+      "marketAim": "To facilitate fair access to the ESX.",
+      "statistics": {
+        "capital": "50 million ETB",
+        "branches": 3
+      }
+    }
+  },
+  {
+    "id": "2",
+    "name": "Zemen Capital",
+    "type": "Adviser",
+    "licensedDate": "2024-05-15",
+    "description": "Provides equity and bond brokerage services in Ethiopia.",
+    "details": {
+      "overview": "Zemen Capital is a licensed broker...",
+      "status": "Active",
+      "licenseFacts": {
+        "licenseNumber": "BRO-2024-001",
+        "licensedDate": "2024-05-15"
+      },
+      "marketAim": "To facilitate fair access to the ESX.",
+      "statistics": {
+        "capital": "50 million ETB",
+        "branches": 3
+      }
+    }
+  },
+  {
+    "id": "3",
+    "name": "Zemen Capital",
+    "type": "Custodian",
+    "licensedDate": "2024-05-15",
+    "description": "Provides equity and bond brokerage services in Ethiopia.",
+    "details": {
+      "overview": "Zemen Capital is a licensed broker...",
+      "status": "Active",
+      "licenseFacts": {
+        "licenseNumber": "BRO-2024-001",
+        "licensedDate": "2024-05-15"
+      },
+      "marketAim": "To facilitate fair access to the ESX.",
+      "statistics": {
+        "capital": "50 million ETB",
+        "branches": 3
+      }
+    }
+  },
+  {
+    "id": "4",
+    "name": "Zemen Capital",
+    "type": "Broker",
+    "licensedDate": "2024-05-15",
+    "description": "Provides equity and bond brokerage services in Ethiopia.",
+    "details": {
+      "overview": "Zemen Capital is a licensed broker...",
+      "status": "Active",
+      "licenseFacts": {
+        "licenseNumber": "BRO-2024-001",
+        "licensedDate": "2024-05-15"
+      },
+      "marketAim": "To facilitate fair access to the ESX.",
+      "statistics": {
+        "capital": "50 million ETB",
+        "branches": 3
+      }
+    }
+  },
+  {
+    "id": "5",
+    "name": "Zemen Capital",
+    "type": "Dealer",
+    "licensedDate": "2024-05-15",
+    "description": "Provides equity and bond brokerage services in Ethiopia.",
+    "details": {
+      "overview": "Zemen Capital is a licensed broker...",
+      "status": "Active",
+      "licenseFacts": {
+        "licenseNumber": "BRO-2024-001",
+        "licensedDate": "2024-05-15"
+      },
+      "marketAim": "To facilitate fair access to the ESX.",
+      "statistics": {
+        "capital": "50 million ETB",
+        "branches": 3
+      }
+    }
+  },
+  {
+    "id": "6",
+    "name": "Zemen Capital",
+    "type": "Custodian",
+    "licensedDate": "2024-05-15",
+    "description": "Provides equity and bond brokerage services in Ethiopia.",
+    "details": {
+      "overview": "Zemen Capital is a licensed broker...",
+      "status": "Active",
+      "licenseFacts": {
+        "licenseNumber": "BRO-2024-001",
+        "licensedDate": "2024-05-15"
+      },
+      "marketAim": "To facilitate fair access to the ESX.",
+      "statistics": {
+        "capital": "50 million ETB",
+        "branches": 3
+      }
+    }
+  },
+  {
+    "id": "7",
+    "name": "Zemen Capital",
+    "type": "Adviser",
+    "licensedDate": "2024-05-15",
+    "description": "Provides equity and bond brokerage services in Ethiopia.",
+    "details": {
+      "overview": "Zemen Capital is a licensed broker...",
+      "status": "Active",
+      "licenseFacts": {
+        "licenseNumber": "BRO-2024-001",
+        "licensedDate": "2024-05-15"
+      },
+      "marketAim": "To facilitate fair access to the ESX.",
+      "statistics": {
+        "capital": "50 million ETB",
+        "branches": 3
+      }
+    }
+  },
+  {
+    "id": "8",
+    "name": "Zemen Capital",
+    "type": "Dealer",
+    "licensedDate": "2024-05-15",
+    "description": "Provides equity and bond brokerage services in Ethiopia.",
+    "details": {
+      "overview": "Zemen Capital is a licensed broker...",
+      "status": "Active",
+      "licenseFacts": {
+        "licenseNumber": "BRO-2024-001",
+        "licensedDate": "2024-05-15"
+      },
+      "marketAim": "To facilitate fair access to the ESX.",
+      "statistics": {
+        "capital": "50 million ETB",
+        "branches": 3
+      }
+    }
+  },
+    {
+    "id": "9",
+    "name": "Zemen Capital",
+    "type": "Dealer",
+    "licensedDate": "2024-05-15",
+    "description": "Provides equity and bond brokerage services in Ethiopia.",
+    "details": {
+      "overview": "Zemen Capital is a licensed broker...",
+      "status": "Active",
+      "licenseFacts": {
+        "licenseNumber": "BRO-2024-001",
+        "licensedDate": "2024-05-15"
+      },
+      "marketAim": "To facilitate fair access to the ESX.",
+      "statistics": {
+        "capital": "50 million ETB",
+        "branches": 3
+      }
+    }
+  },
+  {
+    "id": "10",
+    "name": "Nib Securities",
+    "type": "Broker",
+    "licensedDate": "2024-06-10",
+    "description": "Specializes in stock brokerage and trading services for retail investors.",
+    "details": {
+      "overview": "Nib Securities is a licensed CMSP offering equity trading and research support.",
+      "status": "Active",
+      "licenseFacts": {
+        "licenseNumber": "BRO-2024-003",
+        "licensedDate": "2024-06-10"
+      },
+      "marketAim": "Enhance market liquidity and investor access.",
+      "statistics": {
+        "capital": "40 million ETB",
+        "branches": 2
+      }
+    }
+  },
+  {
+    "id": "11",
+    "name": "Abay Investment Advisory",
+    "type": "Adviser",
+    "licensedDate": "2024-07-01",
+    "description": "Provides professional investment advice and portfolio analysis.",
+    "details": {
+      "overview": "Abay Investment Advisory assists clients with tailored market strategies.",
+      "status": "Active",
+      "licenseFacts": {
+        "licenseNumber": "ADV-2024-001",
+        "licensedDate": "2024-07-01"
+      },
+      "marketAim": "Empower investors through reliable insights.",
+      "statistics": {
+        "capital": "25 million ETB",
+        "branches": 1
+      }
+    }
+  },
+  {
+    "id": "12",
+    "name": "Dashen Custody Services",
+    "type": "Custodian",
+    "licensedDate": "2024-04-18",
+    "description": "Secure custody and clearing services for institutional investors.",
+    "details": {
+      "overview": "Dashen Custody ensures safekeeping and compliance in securities transactions.",
+      "status": "Active",
+      "licenseFacts": {
+        "licenseNumber": "CUS-2024-002",
+        "licensedDate": "2024-04-18"
+      },
+      "marketAim": "Build confidence through secure asset custody.",
+      "statistics": {
+        "capital": "60 million ETB",
+        "branches": 4
+      }
+    }
+  },
+  {
+    "id": "13",
+    "name": "EthioMarket Capital",
+    "type": "Dealer",
+    "licensedDate": "2024-03-25",
+    "description": "Engages in buying and selling of securities as a principal.",
+    "details": {
+      "overview": "EthioMarket Capital actively participates in the Ethiopian securities market.",
+      "status": "Active",
+      "licenseFacts": {
+        "licenseNumber": "DEA-2024-002",
+        "licensedDate": "2024-03-25"
+      },
+      "marketAim": "Provide liquidity and price discovery mechanisms.",
+      "statistics": {
+        "capital": "55 million ETB",
+        "branches": 2
+      }
+    }
+  },
+  {
+    "id": "14",
+    "name": "Horizon Capital Partners",
+    "type": "Adviser",
+    "licensedDate": "2024-05-20",
+    "description": "Advises institutional clients on portfolio management and market entry.",
+    "details": {
+      "overview": "Horizon Capital provides analytical tools and advisory services to optimize investment returns.",
+      "status": "Active",
+      "licenseFacts": {
+        "licenseNumber": "ADV-2024-002",
+        "licensedDate": "2024-05-20"
+      },
+      "marketAim": "Support sustainable capital allocation in Ethiopia.",
+      "statistics": {
+        "capital": "30 million ETB",
+        "branches": 1
+      }
+    }
+  }
+
+
+  
+
+]
